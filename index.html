@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Que son las peticiones HTTP?</h1>
+    <p>
+      Las peticiones HTTP (Hypertext Transfer Protocol) son solicitudes que un
+      cliente (como un navegador web) envía a un servidor para solicitar
+      recursos o información. Estas peticiones se utilizan para interactuar con
+      sitios web, aplicaciones web y servicios en línea. Las peticiones HTTP
+      pueden incluir diferentes métodos, como GET, POST, PUT, DELETE, entre
+      otros, cada uno con un propósito específico para realizar acciones en el
+      servidor. Por ejemplo, una petición GET se utiliza para solicitar datos o
+      recursos, mientras que una petición POST se utiliza para enviar datos al
+      servidor.
+    </p>
+    <h1>Para que sirven las peticiones HTTP?</h1>
+    <p>
+      Las peticiones HTTP sirven para permitir la comunicación entre un cliente
+      (como un navegador web) y un servidor, facilitando la solicitud y el envío
+      de datos o recursos. Estas peticiones son fundamentales para el
+      funcionamiento de internet y permiten interactuar con sitios web,
+      aplicaciones web y servicios en línea.
+    </p>
+    <h1>Tipos de peticiones HTTP</h1>
+    <ul>
+      <li>
+        <strong>GET:</strong> Solicita datos o recursos del servidor. Es la
+        petición más común y se utiliza para obtener información.
+      </li>
+      <li>
+        <strong>POST:</strong> Envía datos al servidor para crear o actualizar
+        recursos. Se utiliza, por ejemplo, para enviar formularios.
+      </li>
+      <li>
+        <strong>PUT:</strong> Actualiza un recurso existente en el servidor o
+        crea uno nuevo si no existe.
+      </li>
+      <li>
+        <strong>DELETE:</strong> Elimina un recurso específico del servidor.
+      </li>
+      <li>
+        <strong>HEAD:</strong> Similar a GET, pero solo solicita los encabezados
+        de la respuesta sin el cuerpo del mensaje.
+      </li>
+      <li>
+        <strong>OPTIONS:</strong> Solicita información sobre las opciones de
+        comunicación disponibles para el recurso solicitado.
+      </li>
+      <li>
+        <strong>PATCH:</strong> Aplica modificaciones parciales a un recurso
+        existente en el servidor.
+      </li>
+    </ul>
+    <h1>Números de las peticiones HTTP</h1>
+    <p>
+      Las peticiones HTTP pueden devolver diferentes códigos de estado que
+      indican el resultado de la solicitud. Estos códigos se dividen en varias
+      categorías:
+    </p>
+    <ul>
+      <li>
+        <strong>1xx (Informativo):</strong> Indica que la solicitud ha sido
+        recibida y el proceso continúa.
+      </li>
+      <li>
+        <strong>2xx (Éxito):</strong> Indica que la solicitud fue exitosa. Por
+        ejemplo, el código 200 significa "OK".
+      </li>
+      <li>
+        <strong>3xx (Redirección):</strong> Indica que se requiere una acción
+        adicional para completar la solicitud, como redirigir a otra URL.
+      </li>
+      <li>
+        <strong>4xx (Error del cliente):</strong> Indica que hubo un error en la
+        solicitud del cliente. Por ejemplo, el código 404 significa "No
+        encontrado".
+      </li>
+      <li>
+        <strong>5xx (Error del servidor):</strong> Indica que hubo un error en
+        el servidor al procesar la solicitud. Por ejemplo, el código 500
+        significa "Error interno del servidor".
+      </li>
+    </ul>
+    <h1>todos los números de estado HTTP</h1>
+    <ul>
+      <li>
+        <strong>100 Continue:</strong> El cliente debe continuar con la
+        solicitud.
+      </li>
+      <li>
+        <strong>101 Switching Protocols:</strong> El servidor acepta cambiar a
+        un protocolo diferente.
+      </li>
+      <li>
+        <strong>102 Processing:</strong> El servidor está procesando la
+        solicitud, pero aún no ha terminado.
+      </li>
+      <li><strong>200 OK:</strong> La solicitud fue exitosa.</li>
+      <li>
+        <strong>201 Created:</strong> La solicitud fue exitosa y se creó un
+        nuevo recurso.
+      </li>
+      <li>
+        <strong>202 Accepted:</strong> La solicitud ha sido aceptada para su
+        procesamiento, pero aún no se ha completado.
+      </li>
+      <li>
+        <strong>203 Non-Authoritative Information:</strong> La información
+        devuelta proviene de una fuente diferente a la original.
+      </li>
+      <li>
+        <strong>204 No Content:</strong> La solicitud fue exitosa, pero no hay
+        contenido para devolver.
+      </li>
+      <li>
+        <strong>205 Reset Content:</strong> La solicitud fue exitosa, pero el
+        cliente debe restablecer la vista del documento.
+      </li>
+      <li>
+        <strong>206 Partial Content:</strong> El servidor está devolviendo solo
+        una parte del recurso debido a una solicitud de rango.
+      </li>
+      <li>
+        <strong>207 Multi-Status:</strong> El servidor devuelve múltiples
+        códigos de estado para diferentes partes de la solicitud.
+      </li>
+      <li>
+        <strong>208 Already Reported:</strong> El servidor ya ha informado sobre
+        este recurso en una respuesta anterior.
+      </li>
+      <li>
+        <strong>226 IM Used:</strong> El servidor ha cumplido con la solicitud y
+        el recurso está siendo utilizado.
+      </li>
+      <li>
+        <strong>300 Multiple Choices:</strong> Hay varias opciones para el
+        recurso solicitado.
+      </li>
+      <li>
+        <strong>301 Moved Permanently:</strong> El recurso solicitado ha sido
+        movido permanentemente a una nueva URL.
+      </li>
+      <li>
+        <strong>302 Found:</strong> El recurso solicitado se encuentra
+        temporalmente en una URL diferente.
+      </li>
+      <li>
+        <strong>303 See Other:</strong> El cliente debe realizar una nueva
+        solicitud a una URL diferente para obtener el recurso solicitado.
+      </li>
+      <li>
+        <strong>304 Not Modified:</strong> El recurso solicitado no ha sido
+        modificado desde la última solicitud, por lo que el cliente puede usar
+        la versión en caché.
+      </li>
+      <li>
+        <strong>305 Use Proxy:</strong> El recurso solicitado debe ser accedido
+        a través de un proxy especificado.
+      </li>
+      <li>
+        <strong>307 Temporary Redirect:</strong> El recurso solicitado se
+        encuentra temporalmente en una URL diferente, pero el cliente debe
+        seguir usando la misma URL para futuras solicitudes.
+      </li>
+      <li>
+        <strong>308 Permanent Redirect:</strong> El recurso solicitado ha sido
+        movido permanentemente a una nueva URL, y el cliente debe usar esa URL
+        para futuras solicitudes.
+      </li>
+      <li>
+        <strong>400 Bad Request:</strong> La solicitud no se pudo entender o es
+        inválida.
+      </li>
+      <li>
+        <strong>401 Unauthorized:</strong> La solicitud requiere autenticación
+        del cliente.
+      </li>
+      <li>
+        <strong>402 Payment Required:</strong> Este código está reservado para
+        uso futuro.
+      </li>
+      <li>
+        <strong>403 Forbidden:</strong> El servidor entiende la solicitud, pero
+        se niega a cumplirla.
+      </li>
+      <li>
+        <strong>404 Not Found:</strong> El recurso solicitado no se pudo
+        encontrar en el servidor.
+      </li>
+      <li>
+        <strong>405 Method Not Allowed:</strong> El método especificado en la
+        solicitud no está permitido para el recurso solicitado.
+      </li>
+      <li>
+        <strong>406 Not Acceptable:</strong> El recurso solicitado no es
+        aceptable según los encabezados de la solicitud.
+      </li>
+      <li>
+        <strong>407 Proxy Authentication Required:</strong> El cliente debe
+        autenticarse con el proxy para acceder al recurso solicitado.
+      </li>
+      <li>
+        <strong>408 Request Timeout:</strong> El cliente no ha enviado una
+        solicitud dentro del tiempo que el servidor estaba preparado para
+        esperar.
+      </li>
+      <li>
+        <strong>409 Conflict:</strong> La solicitud no se pudo completar debido
+        a un conflicto con el estado actual del recurso.
+      </li>
+      <li>
+        <strong>410 Gone:</strong> El recurso solicitado ya no está disponible y
+        no se conoce una nueva ubicación.
+      </li>
+      <li>
+        <strong>411 Length Required:</strong> El servidor requiere que la
+        solicitud incluya un encabezado de longitud de contenido.
+      </li>
+      <li>
+        <strong>412 Precondition Failed:</strong> Una o más condiciones dadas en
+        los encabezados de la solicitud evaluaron como falsas.
+      </li>
+      <li>
+        <strong>413 Payload Too Large:</strong> La solicitud es demasiado grande
+        para ser procesada por el servidor.
+      </li>
+      <li>
+        <strong>414 URI Too Long:</strong> La URI de la solicitud es demasiado
+        larga para ser procesada por el servidor.
+      </li>
+      <li>
+        <strong>415 Unsupported Media Type:</strong> El formato de los datos en
+        la solicitud no es compatible con el recurso solicitado.
+      </li>
+      <li>
+        <strong>416 Range Not Satisfiable:</strong> El cliente ha solicitado un
+        rango de datos que no es válido para el recurso solicitado.
+      </li>
+      <li>
+        <strong>417 Expectation Failed:</strong> El servidor no puede cumplir
+        con las expectativas indicadas en los encabezados de la solicitud.
+      </li>
+      <li>
+        <strong>418 I'm a teapot:</strong> Este código es una broma del
+        protocolo HTTP y se utiliza para indicar que el servidor es un tetera y
+        no puede cumplir con la solicitud de café.
+      </li>
+      <li>
+        <strong>421 Misdirected Request:</strong> La solicitud fue dirigida a un
+        servidor que no es capaz de producir una respuesta adecuada.
+      </li>
+      <li>
+        <strong>422 Unprocessable Entity:</strong> El servidor entiende el tipo
+        de contenido de la solicitud, pero no puede procesar la solicitud debido
+        a errores de validación.
+      </li>
+      <li>
+        <strong>423 Locked:</strong> El recurso solicitado está bloqueado y no
+        puede ser accedido.
+      </li>
+      <li>
+        <strong>424 Failed Dependency:</strong> La solicitud falló debido a una
+        dependencia que no se pudo cumplir.
+      </li>
+      <li>
+        <strong>425 Too Early:</strong> El servidor no está dispuesto a
+        arriesgarse a procesar una solicitud que podría ser repetida.
+      </li>
+      <li>
+        <strong>426 Upgrade Required:</strong> El cliente debe actualizar a un
+        protocolo diferente para acceder al recurso solicitado.
+      </li>
+      <li>
+        <strong>428 Precondition Required:</strong> El servidor requiere que la
+        solicitud incluya condiciones preestablecidas para evitar problemas de
+        concurrencia.
+      </li>
+      <li>
+        <strong>429 Too Many Requests:</strong> El cliente ha enviado demasiadas
+        solicitudes en un período de tiempo determinado.
+      </li>
+      <li>
+        <strong>431 Request Header Fields Too Large:</strong> El servidor no
+        está dispuesto a procesar la solicitud porque los campos de encabezado
+        son demasiado grandes.
+      </li>
+      <li>
+        <strong>451 Unavailable For Legal Reasons:</strong> El recurso
+        solicitado no está disponible debido a razones legales, como una orden
+        judicial.
+      </li>
+      <li>
+        <strong>500 Internal Server Error:</strong> El servidor encontró un
+        error inesperado que le impidió completar la solicitud.
+      </li>
+      <li>
+        <strong>501 Not Implemented:</strong> El servidor no admite la
+        funcionalidad requerida para cumplir con la solicitud.
+      </li>
+      <li>
+        <strong>502 Bad Gateway:</strong> El servidor, actuando como puerta de
+        enlace o proxy, recibió una respuesta no válida del servidor de origen.
+      </li>
+      <li>
+        <strong>503 Service Unavailable:</strong> El servidor no está disponible
+        para manejar la solicitud debido a mantenimiento o sobrecarga.
+      </li>
+      <li>
+        <strong>504 Gateway Timeout:</strong> El servidor, actuando como puerta
+        de enlace o proxy, no recibió una respuesta a tiempo del servidor de
+        origen.
+      </li>
+      <li>
+        <strong>505 HTTP Version Not Supported:</strong> El servidor no admite
+        la versión del protocolo HTTP utilizada en la solicitud.
+      </li>
+      <li>
+        <strong>506 Variant Also Negotiates:</strong> El servidor tiene un error
+        de configuración interna: la negociación transparente para el recurso
+        solicitado resulta en una referencia circular.
+      </li>
+      <li>
+        <strong>507 Insufficient Storage:</strong> El servidor no puede
+        almacenar la representación necesaria para completar la solicitud.
+      </li>
+      <li>
+        <strong>508 Loop Detected:</strong> El servidor detectó un bucle
+        infinito al procesar la solicitud.
+      </li>
+      <li>
+        <strong>510 Not Extended:</strong> La solicitud no se ha cumplido porque
+        requiere extensiones adicionales para ser procesada.
+      </li>
+      <li>
+        <strong>511 Network Authentication Required:</strong> El cliente debe
+        autenticarse para obtener acceso a la red.
+      </li>
+    </ul>
+    <h1>¿Qué es JWT? (Json Web Token)</h1>
+    <p>
+      JWT (JSON Web Token) es un estándar abierto (RFC 7519) que se utiliza para
+      transmitir información de forma segura y compacta entre dos partes
+      mediante un objeto JSON. Se emplea principalmente en el desarrollo web
+      para la autenticación y autorización de usuarios.
+    </p>
+
+    <p>
+      Un JWT consta de tres partes: el encabezado (header), el cuerpo (payload)
+      y la firma (signature). El encabezado contiene información sobre el tipo
+      de token y el algoritmo de firma utilizado. El cuerpo contiene las
+      declaraciones (claims) que representan la información que se desea
+      transmitir, como el identificador del usuario, roles o permisos. La firma
+      se genera utilizando una clave secreta y se utiliza para verificar la
+      integridad del token y su autenticidad.
+    </p>
+    <p>
+      JWT es ampliamente utilizado en aplicaciones web para gestionar la
+      autenticación de usuarios, ya que permite transmitir información de forma
+      segura y sin necesidad de mantener sesiones en el servidor. Además, los
+      tokens JWT pueden ser fácilmente verificados y decodificados por el
+      cliente, lo que facilita la implementación de sistemas de autenticación
+      basados en tokens.
+    </p>
+
+    <h1>¿Qué es un CRUD?</h1>
+    <p>
+      CRUD es un acrónimo que representa las cuatro operaciones básicas de
+      manipulación de datos en una aplicación: Crear (Create), Leer (Read),
+      Actualizar (Update) y Eliminar (Delete). Estas operaciones son
+      fundamentales para el desarrollo de aplicaciones que interactúan con bases
+      de datos o sistemas de almacenamiento de datos.
+    </p>
+    <p>
+      - Crear (Create): Se refiere a la operación de agregar nuevos datos o
+      registros a una base de datos o sistema de almacenamiento.
+    </p>
+    <p>
+      - Leer (Read): Se refiere a la operación de recuperar o consultar datos
+      existentes en una base de datos o sistema de almacenamiento.
+    </p>
+    <p>
+      - Actualizar (Update): Se refiere a la operación de modificar o cambiar
+      datos existentes en una base de datos o sistema de almacenamiento.
+    </p>
+    <p>
+      - Eliminar (Delete): Se refiere a la operación de eliminar o borrar datos
+      existentes en una base de datos o sistema de almacenamiento.
+    </p>
+  </body>
+</html>
